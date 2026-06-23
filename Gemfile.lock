@@ -1,9 +1,13 @@
 GEM
   remote: https://rubygems.org/
   specs:
+    bigdecimal (4.1.2)
     curb (0.9.11)
     data_types (1.1.2)
-    oj (3.13.2)
+    oj (3.17.3)
+      bigdecimal (>= 3.0)
+      ostruct (>= 0.2)
+    ostruct (0.6.3)
     rainbow (3.0.0)
     string-utility (3.0.1)
 
@@ -13,7 +17,7 @@ PLATFORMS
 DEPENDENCIES
   curb (~> 0.9)
   data_types (~> 1)
-  oj (~> 3.12)
+  oj (~> 3.17)
   rainbow (~> 3)
   string-utility (~> 3)
 
